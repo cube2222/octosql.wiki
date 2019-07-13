@@ -355,8 +355,8 @@ Returns the square root of x.
 
 ### Description
 
-* Provided two arguments, returns word[begin:]
-* Provided three arguments, returns word[begin:end]
+* Provided two arguments, returns word[begin:].
+* Provided three arguments, returns word[begin:end].
 
 
 ---
