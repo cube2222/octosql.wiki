@@ -1,0 +1,376 @@
+# Function Documentation
+## abs
+### Calling
+
+* abs(x)
+
+### Arguments
+
+* exactly 1 argument must be provided
+* the 1st argument must satisfy one of the following 
+	* must be of type Int 
+	* must be of type Float 
+  
+
+### Description
+Returns the absolute value of x.
+
+---
+
+## capitalize
+### Calling
+
+* capitalize(text)
+
+### Arguments
+
+* exactly 1 argument must be provided
+* the 1st argument must be of type String  
+
+### Description
+Returns the text with all words capitalized.
+
+---
+
+## ceil
+### Calling
+
+* ceil(x)
+
+### Arguments
+
+* exactly 1 argument must be provided
+* the 1st argument must satisfy one of the following 
+	* must be of type Int 
+	* must be of type Float 
+  
+
+### Description
+Returns the ceiling of x.
+
+---
+
+## float
+### Calling
+
+* float(x)
+
+### Arguments
+
+* exactly 1 argument must be provided
+* the 1st argument must satisfy one of the following 
+	* must be of type Bool 
+	* must be of type Int 
+	* must be of type Float 
+	* must be of type String 
+  
+
+### Description
+Converts x to a Float.
+
+---
+
+## floor
+### Calling
+
+* floor(x)
+
+### Arguments
+
+* exactly 1 argument must be provided
+* the 1st argument must satisfy one of the following 
+	* must be of type Int 
+	* must be of type Float 
+  
+
+### Description
+Returns the floor of x.
+
+---
+
+## greatest
+### Calling
+
+* greatest(...xs)
+
+### Arguments
+
+* at least 1 argument may be provided
+* must satisfy one of 
+	* all arguments must be of type Int  
+	* all arguments must be of type Float  
+ 
+
+### Description
+Returns the greatest argument.
+
+---
+
+## int
+### Calling
+
+* int(x)
+
+### Arguments
+
+* exactly 1 argument must be provided
+* the 1st argument must satisfy one of the following 
+	* must be of type Bool 
+	* must be of type Int 
+	* must be of type Float 
+	* must be of type String 
+  
+
+### Description
+Converts x to an Integer.
+
+---
+
+## least
+### Calling
+
+* least(...xs)
+
+### Arguments
+
+* at least 1 argument may be provided
+* must satisfy one of 
+	* all arguments must be of type Int  
+	* all arguments must be of type Float  
+ 
+
+### Description
+Returns the least argument.
+
+---
+
+## ln
+### Calling
+
+* ln(x)
+
+### Arguments
+
+* exactly 1 argument must be provided
+* the 1st argument must satisfy one of the following 
+	* must be of type Int 
+	* must be of type Float 
+  
+
+### Description
+Returns the natural logarithm of x.
+
+---
+
+## log2
+### Calling
+
+* log2(x)
+
+### Arguments
+
+* exactly 1 argument must be provided
+* the 1st argument must satisfy one of the following 
+	* must be of type Int 
+	* must be of type Float 
+  
+
+### Description
+Returns the logarithm base 2 of x.
+
+---
+
+## lowercase
+### Calling
+
+* lowercase(text)
+
+### Arguments
+
+* exactly 1 argument must be provided
+* the 1st argument must be of type String  
+
+### Description
+Returns the text in lowercase.
+
+---
+
+## matchregexp
+### Calling
+
+* matchregexp(regexp, text)
+
+### Arguments
+
+* exactly 2 arguments must be provided
+* all arguments must be of type String  
+
+### Description
+Returns the first match of regexp in the text.
+
+---
+
+## negate
+### Calling
+
+* negate(x)
+
+### Arguments
+
+* exactly 1 argument must be provided
+* the 1st argument must satisfy one of the following 
+	* must be of type Int 
+	* must be of type Float 
+  
+
+### Description
+Returns x multiplied by -1.
+
+---
+
+## nth
+### Calling
+
+* nth(n, tuple)
+
+### Arguments
+
+* exactly 2 arguments must be provided
+* the 1st argument must be of type Int  
+* the 2nd argument must be of type Tuple  
+
+### Description
+Returns the element with index n in the tuple.
+
+---
+
+## power
+### Calling
+
+* power(x, exponent)
+
+### Arguments
+
+* exactly 2 arguments must be provided
+* all arguments must be of type Float  
+
+### Description
+Returns x to the power of the exponent.
+
+---
+
+## randfloat
+### Calling
+
+* randfloat()
+* randfloat(max)
+* randfloat(min, max)
+
+### Arguments
+
+* at most 2 arguments may be provided
+* all arguments must be of type Int  
+
+### Description
+
+* Provided no arguments, returns a pseudo-random Float in [0.0,1.0).
+* Provided one argument, returns a pseudo-random Float in [0.0,max).
+* Provided two arguments, returns a pseudo-random Float in [min,max).
+
+
+---
+
+## randint
+### Calling
+
+* randint()
+* randint(max)
+* randint(min, max)
+
+### Arguments
+
+* at most 2 arguments may be provided
+* all arguments must be of type Int  
+
+### Description
+
+* Provided no arguments, returns a non-negative pseudo-random Int.
+* Provided one argument, returns a non-negative pseudo-random Int in [0,max).
+* Provided two arguments, returns a pseudo-random Int in [min,max).
+
+
+---
+
+## reverse
+### Calling
+
+* reverse(list)
+
+### Arguments
+
+* exactly 1 argument must be provided
+* the 1st argument must satisfy one of the following 
+	* must be of type String 
+	* must be of type Tuple 
+  
+
+### Description
+
+* Provided a String, returns the reversed string.
+* Provided a Tuple, returns the elements in reverse order.
+
+
+---
+
+## sqrt
+### Calling
+
+* sqrt(x)
+
+### Arguments
+
+* exactly 1 argument must be provided
+* the 1st argument must satisfy one of the following 
+	* must be of type Int 
+	* must be of type Float 
+  
+
+### Description
+Returns the square root of x.
+
+---
+
+## sub
+### Calling
+
+* sub(word, begin)
+* sub(word, begin, end)
+
+### Arguments
+
+* at least 2 arguments may be provided
+* at most 3 arguments may be provided
+* the 1st argument must be of type String  
+* the 2nd argument must be of type Int  
+* if the 3rd argument is provided, then the 3rd argument must be of type Int   
+
+### Description
+
+* Provided two arguments, returns word[begin:]
+* Provided three arguments, returns word[begin:end]
+
+
+---
+
+## uppercase
+### Calling
+
+* uppercase(text)
+
+### Arguments
+
+* exactly 1 argument must be provided
+* the 1st argument must be of type String  
+
+### Description
+Returns the text in uppercase.
