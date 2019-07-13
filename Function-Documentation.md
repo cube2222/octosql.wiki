@@ -49,6 +49,28 @@ Returns the ceiling of x.
 
 ---
 
+## contains
+### Calling
+
+* contains(substring, text)
+* contains(element, tuple)
+
+### Arguments
+
+* exactly 2 arguments must be provided
+* must satisfy one of 
+	* all arguments must be of type String  
+	* the 2nd argument must be of type Tuple  
+ 
+
+### Description
+
+* Provided a String, returns whether it contains the given substring.
+* Provided a Tuple, returns whether it contains the given element. 
+
+
+---
+
 ## float
 ### Calling
 
@@ -105,6 +127,58 @@ Returns the greatest argument.
 
 ---
 
+## hasprefix
+### Calling
+
+* hasprefix(prefix, text)
+
+### Arguments
+
+* exactly 2 arguments must be provided
+* all arguments must be of type String  
+
+### Description
+Returns whether the text begins with prefix.
+
+---
+
+## hassuffix
+### Calling
+
+* hassuffix(suffix, text)
+
+### Arguments
+
+* exactly 2 arguments must be provided
+* all arguments must be of type String  
+
+### Description
+Returns whether the text ends with suffix.
+
+---
+
+## index
+### Calling
+
+* index(substring, text)
+* index(element, tuple)
+
+### Arguments
+
+* exactly 2 arguments must be provided
+* must satisfy one of 
+	* all arguments must be of type String  
+	* the 2nd argument must be of type Tuple  
+ 
+
+### Description
+
+* Provided a String, returns the index of the substring in the text, or -1 if the text doesn't contain it.
+* Provided a Tuple, returns the index of the element in the tuple, or -1 if the tuple doesn't contain it.
+
+
+---
+
 ## int
 ### Calling
 
@@ -140,6 +214,24 @@ Converts x to an Integer.
 
 ### Description
 Returns the least argument.
+
+---
+
+## length
+### Calling
+
+* length(seq)
+
+### Arguments
+
+* exactly 1 argument must be provided
+* the 1st argument must satisfy one of the following 
+	* must be of type String 
+	* must be of type Tuple 
+  
+
+### Description
+Returns the length of the given Tuple or String.
 
 ---
 
@@ -227,6 +319,18 @@ Returns x multiplied by -1.
 
 ---
 
+## now
+### Calling
+
+* now()
+
+### Arguments
+exactly 0 arguments must be provided
+### Description
+Returns the current time.
+
+---
+
 ## nth
 ### Calling
 
@@ -300,6 +404,21 @@ Returns x to the power of the exponent.
 
 ---
 
+## replace
+### Calling
+
+* replace(old, new, text)
+
+### Arguments
+
+* exactly 3 arguments must be provided
+* all arguments must be of type String  
+
+### Description
+Returns the text with all the instances of old replaced with new.
+
+---
+
 ## reverse
 ### Calling
 
@@ -336,6 +455,22 @@ Returns x to the power of the exponent.
 
 ### Description
 Returns the square root of x.
+
+---
+
+## strjoin
+### Calling
+
+* strjoin(tuple, delimiter)
+
+### Arguments
+
+* exactly 2 arguments must be provided
+* the 1st argument must be of type Tuple  
+* the 2nd argument must be of type String  
+
+### Description
+Returns the elements of the string tuple joined into a string separated by the delimiter.
 
 ---
 
