@@ -461,13 +461,13 @@ Returns the square root of x.
 ## strjoin
 ### Calling
 
-* strjoin(tuple, delimiter)
+* strjoin(delimiter, tuple)
 
 ### Arguments
 
 * exactly 2 arguments must be provided
-* the 1st argument must be of type Tuple  
-* the 2nd argument must be of type String  
+* the 1st argument must be of type String  
+* the 2nd argument must be of type Tuple  
 
 ### Description
 Returns the elements of the string tuple joined into a string separated by the delimiter.
