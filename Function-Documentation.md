@@ -13,12 +13,10 @@
 	* all arguments must be of type Int  
 	* all arguments must be of type Float  
 	* 
-
 		* the 1st argument must be of type Duration  
 		* the 2nd argument must be of type Int  
 
 	* 
-
 		* the 1st argument must be of type Duration  
 		* the 2nd argument must be of type Float  
 
@@ -39,7 +37,6 @@ Returns the dot product of the two arguments.
 must satisfy one of 
 
 * 
-
 	* at least 1 argument may be provided
 	* at most 2 arguments may be provided
 	* must satisfy one of 
@@ -50,7 +47,6 @@ must satisfy one of
  
 
 * 
-
 	* exactly 2 arguments must be provided
 	* the 1st argument must be of type Time  
 	* the 2nd argument must be of type Duration  
@@ -71,7 +67,6 @@ Returns the sum of the two arguments.
 must satisfy one of 
 
 * 
-
 	* at least 1 argument may be provided
 	* at most 2 arguments may be provided
 	* must satisfy one of 
@@ -82,7 +77,6 @@ must satisfy one of
  
 
 * 
-
 	* exactly 2 arguments must be provided
 	* the 1st argument must be of type Time  
 	* the 2nd argument must be of type Duration  
@@ -108,17 +102,14 @@ Returns the difference between the two arguments.
 	* all arguments must be of type Int  
 	* all arguments must be of type Float  
 	* 
-
 		* the 1st argument must be of type Duration  
 		* the 2nd argument must be of type Int  
 
 	* 
-
 		* the 1st argument must be of type Duration  
 		* the 2nd argument must be of type Float  
 
 	* 
-
 		* the 1st argument must be of type Duration  
 		* the 2nd argument must be of type Duration  
 
@@ -225,12 +216,10 @@ Returns the ceiling of x.
 must satisfy one of 
 
 * 
-
 	* exactly 1 argument must be provided
 	* the 1st argument must be of type String  
 
 * 
-
 	* exactly 2 arguments must be provided
 	* the 1st argument must be of type Int  
 	* the 2nd argument 
