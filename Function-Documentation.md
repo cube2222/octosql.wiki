@@ -189,6 +189,7 @@ Returns the ceiling of x.
 
 ### Arguments
 must satisfy one of 
+
 * 
 	* exactly 1 argument must be provided
 	* the 1st argument must be of type String  
