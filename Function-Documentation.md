@@ -1,3 +1,113 @@
+## *
+### Calling
+
+* *(left, right)
+
+### Arguments
+
+* exactly 2 arguments must be provided
+* must satisfy one of 
+	* all arguments must be of type Int  
+	* all arguments must be of type Float  
+	* 
+		* the 1st argument must be of type Duration  
+		* the 2nd argument must be of type Int  
+
+	* 
+		* the 1st argument must be of type Duration  
+		* the 2nd argument must be of type Float  
+
+ 
+
+### Description
+Returns the dot product of the two arguments.
+
+---
+
+## +
+### Calling
+
+* +(left, right)
+
+### Arguments
+must satisfy one of 
+* 
+	* at least 1 argument may be provided
+	* at most 2 arguments may be provided
+	* must satisfy one of 
+		* all arguments must be of type Int  
+		* all arguments must be of type Float  
+		* all arguments must be of type Duration  
+ 
+
+* 
+	* exactly 2 arguments must be provided
+	* the 1st argument must be of type Time  
+	* the 2nd argument must be of type Duration  
+
+ 
+### Description
+Returns the sum of the two arguments.
+
+---
+
+## -
+### Calling
+
+* -(left, right)
+
+### Arguments
+must satisfy one of 
+* 
+	* at least 1 argument may be provided
+	* at most 2 arguments may be provided
+	* must satisfy one of 
+		* all arguments must be of type Int  
+		* all arguments must be of type Float  
+		* all arguments must be of type Duration  
+ 
+
+* 
+	* exactly 2 arguments must be provided
+	* the 1st argument must be of type Time  
+	* the 2nd argument must be of type Duration  
+
+ 
+### Description
+Returns the difference between the two arguments.
+
+---
+
+## /
+### Calling
+
+* /(left, right)
+
+### Arguments
+
+* exactly 2 arguments must be provided
+* must satisfy one of 
+	* all arguments must be of type Int  
+	* all arguments must be of type Float  
+	* 
+		* the 1st argument must be of type Duration  
+		* the 2nd argument must be of type Int  
+
+	* 
+		* the 1st argument must be of type Duration  
+		* the 2nd argument must be of type Float  
+
+	* 
+		* the 1st argument must be of type Duration  
+		* the 2nd argument must be of type Duration  
+
+ 
+
+### Description
+Returns the division of the two arguments.
+
+---
+
 ## abs
 ### Calling
 
@@ -67,6 +177,35 @@ Returns the ceiling of x.
 
 * Provided a String, returns whether it contains the given substring.
 * Provided a Tuple, returns whether it contains the given element. 
+
+
+---
+
+## duration
+### Calling
+
+* duration(duration)
+* duration(count, unit)
+
+### Arguments
+must satisfy one of 
+* 
+	* exactly 1 argument must be provided
+	* the 1st argument must be of type String  
+
+* 
+	* exactly 2 arguments must be provided
+	* the 1st argument must be of type Int  
+	* the 2nd argument 
+		* must be of type String 
+		* must be one of: ['nanosecond', 'microsecond', 'millisecond', 'second', 'minute', 'hour', 'day', 'month'] 
+ 
+
+ 
+### Description
+
+* Provided one argument, parses the duration as in https://golang.org/pkg/time/#ParseDuration
+* Provided two arguments, returns the duration equal to count of unit.
 
 
 ---
