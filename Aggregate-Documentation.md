@@ -1,6 +1,6 @@
 ## avg
 ### Description
-Averages Floats or Ints in the group. You may not mix types.
+Averages Floats, Ints or Durations in the group. You may not mix types.
 
 ---
 
@@ -36,19 +36,19 @@ Takes the last received element in the group.
 
 ## max
 ### Description
-Takes the maximum element in the group. Works with Ints, Floats, Strings, Booleans, Times.
+Takes the maximum element in the group. Works with Ints, Floats, Strings, Booleans, Times, Durations.
 
 ---
 
 ## min
 ### Description
-Takes the minimum element in the group. Works with Ints, Floats, Strings, Booleans, Times.
+Takes the minimum element in the group. Works with Ints, Floats, Strings, Booleans, Times, Durations.
 
 ---
 
 ## sum
 ### Description
-Sums Floats or Ints in the group. You may not mix types.
+Sums Floats, Ints or Durations in the group. You may not mix types.
 
 ---
 
