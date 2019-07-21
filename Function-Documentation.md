@@ -179,6 +179,25 @@ Returns the ceiling of x.
 
 ---
 
+## coalesce
+### Calling
+
+
+* coalesce(...args)
+
+### Arguments
+
+
+* at least 1 argument may be provided
+
+### Description
+
+
+* Returns the first non-null argument, or null if there isn't any.
+
+
+---
+
 ## contains
 ### Calling
 
@@ -553,6 +572,25 @@ Returns the current time.
 
 ### Description
 Returns the element with index n in the tuple.
+
+---
+
+## nullif
+### Calling
+
+
+* nullif(to_replace, target)
+
+### Arguments
+
+
+* exactly 2 arguments must be provided
+
+### Description
+
+
+* Returns null if target equals to_replace, returns target otherwise.
+
 
 ---
 
