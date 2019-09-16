@@ -1,3 +1,4 @@
+Example: SELECT * FROM range(range_start => 1, range_end => 5) r
 ## range
 ### Calling
 
