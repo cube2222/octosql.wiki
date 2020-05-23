@@ -1,6 +1,22 @@
+# Aggregate Documentation
+## Table of Contents
+* [avg](#avg)
+* [avg_distinct](#avg_distinct)
+* [count](#count)
+* [count_distinct](#count_distinct)
+* [first](#first)
+* [key](#key)
+* [last](#last)
+* [max](#max)
+* [min](#min)
+* [sum](#sum)
+* [sum_distinct](#sum_distinct)
+
+---
+
 ## avg
 ### Description
-Averages Floats, Ints or Durations in the group. You may not mix types.
+Works like [sum](#sum) and [count](#count) combined
 
 ---
 
@@ -12,7 +28,7 @@ Works like [avg](#avg), only taking into account distinct elements per group.
 
 ## count
 ### Description
-Averages elements in the group.
+Counts elements in the group.
 
 ---
 
@@ -28,6 +44,12 @@ Takes the first received element in the group.
 
 ---
 
+## key
+### Description
+Stores aggregated key
+
+---
+
 ## last
 ### Description
 Takes the last received element in the group.
@@ -36,13 +58,13 @@ Takes the last received element in the group.
 
 ## max
 ### Description
-Takes the maximum element in the group. Works with Ints, Floats, Strings, Booleans, Times, Durations.
+Takes the maximum element in the group. Works with any type.
 
 ---
 
 ## min
 ### Description
-Takes the minimum element in the group. Works with Ints, Floats, Strings, Booleans, Times, Durations.
+Takes the minimum element in the group. Works with any type.
 
 ---
 
