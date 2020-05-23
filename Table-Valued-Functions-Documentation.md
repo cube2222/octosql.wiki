@@ -40,8 +40,8 @@ Creating percentile watermark that stores watermark value based on percentile of
 Fields explanation:
 
 
-* events (must be positive) - represents amount of (most recent) events stored
-* percentile (must be positive and less than 100.0) - represents percentile of recently stored events that are BIGGER than watermark value. 
+* `events` (must be positive) - represents amount of (most recent) events stored
+* `percentile` (must be positive and less than 100.0) - represents percentile of recently stored events that are BIGGER than watermark value. 
 	Ex. if percentile = 35 then 35% of events stored must be bigger than watermark value, so watermark position is at 65th percentile of events stored (in sorted way)
-* frequency (must be positive) - represents amount of events to be seen before initiating next watermark update
+* `frequency` (must be positive) - represents amount of events to be seen before initiating next watermark update
 
