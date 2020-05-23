@@ -1,3 +1,47 @@
+# Function Documentation
+## Table of Contents
+* [*](#)
+* [+](#-1)
+* [-](#-)
+* [/](#-2)
+* [abs](#abs)
+* [capitalize](#capitalize)
+* [ceil](#ceil)
+* [coalesce](#coalesce)
+* [contains](#contains)
+* [decode_base32](#decode_base32)
+* [duration](#duration)
+* [float](#float)
+* [floor](#floor)
+* [greatest](#greatest)
+* [hasprefix](#hasprefix)
+* [hassuffix](#hassuffix)
+* [index](#index)
+* [int](#int)
+* [least](#least)
+* [length](#length)
+* [ln](#ln)
+* [log2](#log2)
+* [lowercase](#lowercase)
+* [negate](#negate)
+* [now](#now)
+* [nth](#nth)
+* [nullif](#nullif)
+* [parse_time](#parse_time)
+* [power](#power)
+* [randfloat](#randfloat)
+* [randint](#randint)
+* [regexp_find](#regexp_find)
+* [regexp_matches](#regexp_matches)
+* [replace](#replace)
+* [reverse](#reverse)
+* [sqrt](#sqrt)
+* [strjoin](#strjoin)
+* [sub](#sub)
+* [uppercase](#uppercase)
+
+---
+
 ## *
 ### Calling
 
@@ -224,6 +268,26 @@ Returns the ceiling of x.
 
 ---
 
+## decode_base32
+### Calling
+
+
+* decode_base32(text)
+
+### Arguments
+
+
+* exactly 1 argument must be provided
+* all arguments must be of type String  
+
+### Description
+
+
+* Decodes the text from Base32. Especially useful when using a datasource which stores text as byte fields.
+
+
+---
+
 ## duration
 ### Calling
 
@@ -244,7 +308,7 @@ must satisfy one of
 	* the 2nd argument 
 
 		* must be of type String 
-		* must be one of: ['nanosecond', 'microsecond', 'millisecond', 'second', 'minute', 'hour', 'day', 'month'] 
+		* must be one of: [string:"nanosecond" , string:"microsecond" , string:"millisecond" , string:"second" , string:"minute" , string:"hour" , string:"day" , string:"month" ] 
  
 
  
@@ -506,23 +570,6 @@ Returns the text in lowercase.
 
 ---
 
-## matchregexp
-### Calling
-
-
-* matchregexp(regexp, text)
-
-### Arguments
-
-
-* exactly 2 arguments must be provided
-* all arguments must be of type String  
-
-### Description
-Returns the first match of regexp in the text.
-
----
-
 ## negate
 ### Calling
 
@@ -594,6 +641,26 @@ Returns the element with index n in the tuple.
 
 ---
 
+## parse_time
+### Calling
+
+
+* parse_time(format, text)
+
+### Arguments
+
+
+* exactly 2 arguments must be provided
+* all arguments must be of type String  
+
+### Description
+
+
+* Parses the text using the time format given. The format argument should encode the date 'Mon Jan 2 15:04:05 -0700 MST 2006'.
+
+
+---
+
 ## power
 ### Calling
 
@@ -656,6 +723,40 @@ Returns x to the power of the exponent.
 * Provided one argument, returns a non-negative pseudo-random Int in [0,max).
 * Provided two arguments, returns a pseudo-random Int in [min,max).
 
+
+---
+
+## regexp_find
+### Calling
+
+
+* regexp_find(regexp, text)
+
+### Arguments
+
+
+* exactly 2 arguments must be provided
+* all arguments must be of type String  
+
+### Description
+Returns the first match of regexp in the text.
+
+---
+
+## regexp_matches
+### Calling
+
+
+* regexp_matches(regexp, text)
+
+### Arguments
+
+
+* exactly 2 arguments must be provided
+* all arguments must be of type String  
+
+### Description
+Returns a boolean indicating if the text matches the given regular expression.
 
 ---
 
