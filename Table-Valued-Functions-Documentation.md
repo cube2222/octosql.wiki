@@ -3,7 +3,7 @@
 
 
 * Underlying source => TABLE(\<source\>) (e.g. `TABLE(e)`)
-* Time field => DESCRIPTION(\<time_field\>) (e.g. `DESCRIPTOR(e.time)`)
+* Time field => DESCRIPTOR(\<time_field\>) (e.g. `DESCRIPTOR(e.time)`)
 * Expression: any other value like integer constant, interval => no changes (e.g. `5`, `INTERVAL 1 SECOND`)
 
 ## Table of Contents
