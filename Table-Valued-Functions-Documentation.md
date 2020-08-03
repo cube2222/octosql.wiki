@@ -3,7 +3,7 @@
 
 
 * Underlying source => TABLE(\<source\>) (e.g. `TABLE(e)`)
-* Time field => DESCRIPTOR(\<time_field\>) (e.g. `DESCRIPTOR(e.time)`)
+* Time field => DESCRIPTION(\<time_field\>) (e.g. `DESCRIPTOR(e.time)`)
 * Expression: any other value like integer constant, interval => no changes (e.g. `5`, `INTERVAL 1 SECOND`)
 
 ## Table of Contents
@@ -28,15 +28,15 @@ Returns a list of numbers from range_start inclusive to range_end exclusive. The
 ### Calling
 tumble(source => \<Source\>, time_field => \<Descriptor\>, window_length => \<interval\>, offset => \<interval\>)
 ### Description
-Adds window_start and window_end of the record, based on which window the time_field value falls into.
+Adds window_start and window_end of the record, based on which window the time_field value falls into. The source may be specified as a subquery or as TABLE(tablename), and the time_field should be specified as DESCRIPTOR(field_name).
 ### Example
 ```
 WITH
      with_tumble AS (SELECT * FROM tumble(
                      source=>TABLE(events),
-		     time_field=>DESCRIPTOR(e.time),
-		     window_length=> INTERVAL 1 MINUTE,
-		     offset => INTERVAL 0 SECONDS) e),
+                     time_field=>DESCRIPTOR(e.time),
+                     window_length=> INTERVAL 1 MINUTE,
+                     offset => INTERVAL 0 SECONDS) e),
 SELECT e.team, COUNT(*) as goals
 FROM with_tumble e
 GROUP BY e.team
@@ -54,9 +54,9 @@ Creating standard watermark that stores watermark value of `<maximal record even
 ```
 WITH
      with_watermark AS (SELECT * FROM max_diff_watermark(
-		        source=>TABLE(events),
-		        time_field=>DESCRIPTOR(time)),
-		        offset=>INTERVAL 5 SECONDS) e),
+                        source=>TABLE(events),
+                        time_field=>DESCRIPTOR(time)),
+                        offset=>INTERVAL 5 SECONDS) e),
 SELECT e.team, COUNT(*) as goals
 FROM with_watermark e
 GROUP BY e.team
@@ -82,13 +82,14 @@ Fields explanation:
 ```
 WITH
      with_watermark AS (SELECT * FROM percentile_watermark(
-		        source=>TABLE(events),
-		        time_field=>DESCRIPTOR(time)) e),
-		        events=>5,
-		        percentile=>30.0,
-		        frequency=>2) e),
+                        source=>TABLE(events),
+                        time_field=>DESCRIPTOR(time)) e),
+                        events=>5,
+                        percentile=>30.0,
+                        frequency=>2) e),
 SELECT e.team, COUNT(*) as goals
 FROM with_watermark e
 GROUP BY e.team
 TRIGGER COUNTING 100, ON WATERMARK
 ```
+Process finished with exit code 0
