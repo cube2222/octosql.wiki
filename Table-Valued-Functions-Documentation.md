@@ -32,11 +32,11 @@ Adds window_start and window_end of the record, based on which window the time_f
 ### Example
 ```
 WITH
-	with_tumble AS (SELECT * FROM tumble(
-                source=>TABLE(events),
-		time_field=>DESCRIPTOR(e.time),
-		window_length=> INTERVAL 1 MINUTE,
-		offset => INTERVAL 0 SECONDS) e),
+     with_tumble AS (SELECT * FROM tumble(
+                     source=>TABLE(events),
+		     time_field=>DESCRIPTOR(e.time),
+		     window_length=> INTERVAL 1 MINUTE,
+		     offset => INTERVAL 0 SECONDS) e),
 SELECT e.team, COUNT(*) as goals
 FROM with_tumble e
 GROUP BY e.team
@@ -53,10 +53,10 @@ Creating standard watermark that stores watermark value of `<maximal record even
 ### Example
 ```
 WITH
-	with_watermark AS (SELECT * FROM max_diff_watermark(
-		source=>TABLE(events),
-		time_field=>DESCRIPTOR(time)),
-		offset=>INTERVAL 5 SECONDS) e),
+     with_watermark AS (SELECT * FROM max_diff_watermark(
+		        source=>TABLE(events),
+		        time_field=>DESCRIPTOR(time)),
+		        offset=>INTERVAL 5 SECONDS) e),
 SELECT e.team, COUNT(*) as goals
 FROM with_watermark e
 GROUP BY e.team
@@ -81,12 +81,12 @@ Fields explanation:
 ### Example
 ```
 WITH
-	with_watermark AS (SELECT * FROM percentile_watermark(
-		source=>TABLE(events),
-		time_field=>DESCRIPTOR(time)) e),
-		events=>5,
-		percentile=>30.0,
-		frequency=>2) e),
+     with_watermark AS (SELECT * FROM percentile_watermark(
+		        source=>TABLE(events),
+		        time_field=>DESCRIPTOR(time)) e),
+		        events=>5,
+		        percentile=>30.0,
+		        frequency=>2) e),
 SELECT e.team, COUNT(*) as goals
 FROM with_watermark e
 GROUP BY e.team
