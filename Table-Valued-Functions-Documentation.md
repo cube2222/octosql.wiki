@@ -28,7 +28,7 @@ Returns a list of numbers from range_start inclusive to range_end exclusive. The
 ### Calling
 tumble(source => \<Source\>, time_field => \<Descriptor\>, window_length => \<interval\>, offset => \<interval\>)
 ### Description
-Adds window_start and window_end of the record, based on which window the time_field value falls into. The source may be specified as a subquery or as TABLE(tablename), and the time_field should be specified as DESCRIPTOR(field_name).
+Adds window_start and window_end of the record, based on which window the time_field value falls into.
 ### Example
 ```
 WITH
@@ -92,4 +92,3 @@ FROM with_watermark e
 GROUP BY e.team
 TRIGGER COUNTING 100, ON WATERMARK
 ```
-Process finished with exit code 0
